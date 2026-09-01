@@ -23,7 +23,7 @@ Every entity in the game (Player and Buds) shares the same 6 base stats, but the
 - [[Leveling, Conditioning, and Stock]] (XP curves, stat variance, and training)
 
 ## 2. Bloom Saturation and Sickness
-The player is biologically susceptible to the Bloom. There is no natural immunity; survival relies on crafted gear, food buffs, Symbiosis Harnesses, and faction serums.
+The player is biologically susceptible to the Bloom. There is no natural immunity for the player; survival relies on crafted gear, food buffs, Symbiosis Harnesses, and faction serums. Buds are not susceptible to Bloom Saturation and do not suffer from any kind of debuff or sickness related to the Bloom, or temperature.
 
 - **Exposure Math:** `Delta = Saturation % - Bloom Resistance %`. If Delta is positive, debuffs ramp.
 - **Ramping Debuffs:** Early exposure applies proportional penalties to work speed, movement speed, and damage. Continued exposure escalates into Sickness (HP drain).
