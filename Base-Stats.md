@@ -25,8 +25,8 @@ Every entity in the game (the Player and Buds) shares the same 6 base stats, but
 
 ### 4. Agility (Precision, Speed & Evasion)
 - **Combat (Offense):** Attack speed. Scales debuff (Crowd Control (CC) and Damage Over Time (DoT)) application and multi-hit skills.
-- **Combat (Defense):** 
-  - *Player:* Extends i-frame duration during manual dodges. 
+- **Combat (Defense):**
+  - *Player:* Extends i-frame duration during manual dodges.
   - *Buds:* Grants passive Evasion (Dodge Chance).
 - **Player Actions:** Crafting and Doctoring quality/speed.
 - **Bud Jobs:** Crafting, Doctoring, Harvesting (delicate gathering), Scout stealth/evasion (Chance to trigger a base raid).
@@ -44,8 +44,8 @@ Every entity in the game (the Player and Buds) shares the same 6 base stats, but
 
 - **The Death of Stamina:** Stamina is completely removed from gathering. The player gathers until the node breaks or inventory is full. Utility scales work speed and skill cooldown efficiency. Combat evasion is gated by i-frames, cooldowns, and Gear Weight.
 - **Strength Scales All Damage:** Strength is the primary damage-scaling stat for all damage-dealing attacks and skills. It does not exclusively own heavy attacks—heavy attacks are a weapon/skill behavior. Strength provides the raw damage behind every hit.
-- **Agility Scales Tempo, Multi-Hit, and Evasion:** Agility governs attack speed for both the player and Buds. It also scales Crowd Control application and multi-hit skill behavior. For the player, Agility slightly extends dodge i-frame duration. For Buds, Agility contributes passive Evasion/dodge chance.
-- **Defense = Damage Reduction:** Defense handles pure damage reduction. It is provided by armor for the player, and by natural durability for Buds. Defense no longer governs stagger resistance.
+- **Agility Scales Tempo, Multi-Hit, Debuffs, and Evasion:** *(consistency tweak)* Agility governs attack speed for both the player and Buds. It also scales debuff application (Crowd Control and Damage Over Time) and multi-hit skill behavior. For the player, Agility slightly extends dodge i-frame duration. For Buds, Agility contributes passive Evasion/dodge chance.
+- **Defense = Damage Reduction:** *(consistency tweak)* Defense handles pure damage reduction. It is provided by armor for the player, and by inherent growth (Stock modified by conditioning, general level, and traits) for Buds. Defense no longer governs stagger resistance.
 - **Vitality Replaces HP and Governs Stability:** Vitality governs the HP pool, Stagger Resistance, Equip Load, Carry Capacity, and Support scaling. Baseline stagger resistance comes from Vitality; true hyper-armor remains reserved for specific active skills. Equip Load determines how much gear weight the player can wear before suffering weight-class penalties. Carry Capacity determines player inventory encumbrance and Bud hauling capacity per trip.
 - **Utility as Efficiency, Not Burden:** Utility governs work speed across all jobs and reduces active/weapon skill cooldowns. For Buds, it also governs Scouting POI discovery. Utility no longer governs Equip Load or Hauling carry capacity.
 
