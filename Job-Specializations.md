@@ -5,6 +5,12 @@ Jobs are the tasks Buds perform for the colony. Every job is exclusive to Buds �
 ## The 12 Jobs
 There are 12 job specializations. 11 are available at Stage 1; **Crafting** is reserved for Stage 2 evolutions (Astraloom is the sole species exception).
 
+## The Combat Track
+- Every Bud also progresses a universal combat track that behaves like a job specialization: independent XP pool, cap of Level 10, and a species-specific evolution threshold (tentatively 4-6).
+- Combat is not a base-economy job and produces no workstation output. Its progression gates the Combat evolution branch and reflects the Bud's fighting experience.
+- Combat XP is earned by fighting in the active party. A base-assigned Bud can raise it without joining the party via the dedicated combat training workstation.
+- This creates a natural separation: working Buds raise job and general levels, party Buds raise combat and general levels, and the training workstation is the intentional bridge for working a Bud toward its combat evolution.
+
 ### Generalist Jobs (No Type Restriction)
 - **Mining** — Strength — node damage
 - **Logging** — Strength — node damage (trees)
