@@ -21,7 +21,7 @@ To eliminate the performance cost of calculating hundreds of overlapping radii e
 - **Performance:** All checks are local and only run when a piece is placed or deleted, so even a 100-piece house only calculates its outer perimeter.
 - **Territory Rules:**
   - Wild Buds and enemy raids cannot spawn inside the Home Territory.
-  - Trees inside the Home Territory fell statically (no physics scatter).
+  - Trees inside the Home Territory behave exactly like trees in the wild: they convert to materials and fall as physics objects, automatically caught by the player's or Hauling Buds' loot magnet.
   - **Passive Wood:** Trees inside the Home Territory respawn naturally unless their ground block is altered (paved over, dug up, replaced) or covered by a designated zone (Farm, Orchard, Patrol).
 
 ## The Base Core and Management Bisectors
