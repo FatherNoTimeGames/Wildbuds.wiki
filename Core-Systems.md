@@ -5,18 +5,10 @@ This pillar covers the mathematical and mechanical rules that govern survival, p
 ## 1. Core Stats & Progression Framework
 Every entity in the game (Player and Buds) shares the same 6 base stats, but they apply differently depending on the entity's role.
 
-### The 6 Base Stats
-1. **Strength (Brute Force & Impact):** Raw damage. Scales mining/logging node damage and Heat Generation output.
-2. **Defense (Mitigation):** Pure damage reduction. Gained via armor (Player) or natural hides/shells (Buds). Scales Cooling output.
-3. **Vitality (Bulk, Stability & Sustain):** Governs HP Pool, Stagger Resistance (Poise), Equip Load (Weight Classes), and Carry Capacity. The primary scaling stat for Support/Healing skills and Water Generation.
-4. **Agility (Precision, Speed & Evasion):** Attack speed, Crowd Control application, and multi-hit skills. Extends player dodge i-frames and grants Buds passive evasion. Scales Crafting/Doctoring/Harvesting.
-5. **Speed (Mobility & Transit):** Movement speed, kiting, Hauling transit speed, Scouting range, and Electricity Generation.
-6. **Utility (Efficiency & Flow):** Universal Work Speed multiplier and Active Skill Cooldown Reduction. Scales Scouting POI discovery.
+## 1. [[Base Stats]]
+Every entity in the game (Player and Buds) shares the same 6 base stats: Strength, Defense, Vitality, Agility, Speed, and Utility. 
 
-### Key Stat Decisions
-- **The Death of Stamina:** Stamina is completely removed from gathering. Utility scales work speed; combat evasion is gated by i-frames and Gear Weight.
-- **Vitality = Poise & Equip Load:** High Vitality allows players to wear heavier gear while maintaining the dodge speed of a lower weight class, and allows them to swing through enemy attacks without flinching (baseline stagger resistance).
-- **No Durability:** Tools, weapons, and armor do not degrade. Progression friction comes from inventory limits, environmental exposure, and tactical combat.
+- **Key Decisions:** Stamina is removed (Utility handles work speed/i-frames). Vitality governs Poise, Equip Load, and Carry Capacity. Strength scales all raw damage.
 
 *Deep Dives:*
 - [[Job Specializations]] (The 12 Bud Jobs and Throughput Formula)
