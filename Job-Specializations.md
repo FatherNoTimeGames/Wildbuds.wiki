@@ -1,6 +1,6 @@
 # Job Specializations
 
-Jobs are the tasks Buds perform for the colony. Every job is exclusive to Buds — the player can always perform the same work manually with the [[The Armature]], but Buds automate and accelerate it. Each job is governed by a Primary Stat (quality/power), a Job Level (base output), and Utility (universal speed multiplier).
+Jobs are the tasks Buds perform for the colony. Every job is exclusive to Buds — the player can always perform the same work manually with the [[The Armature]], but Buds automate and accelerate it. Each job is governed by a Primary Stat (quality/power), a Job Level (base output), and [[Utility|Base Stats]] (universal speed multiplier).
 
 ## The 12 Jobs
 There are 12 job specializations. 11 are available at Stage 1; **Crafting** is reserved for Stage 2 evolutions (Astraloom is the sole species exception).
@@ -12,22 +12,22 @@ There are 12 job specializations. 11 are available at Stage 1; **Crafting** is r
 - This creates a natural separation: working Buds raise job and general levels, party Buds raise combat and general levels, and the training workstation is the intentional bridge for working a Bud toward its combat evolution.
 
 ### Generalist Jobs (No Type Restriction)
-- **Mining** — Strength — node damage
-- **Logging** — Strength — node damage (trees)
-- **Planting** — Utility — work speed
-- **Harvesting** — Agility — yield (delicate gathering, less crop damage)
-- **Hauling** — Speed + Vitality — transit speed (Speed) + carry capacity per trip (Vitality)
-- **Doctoring** — Agility — treatment quality + Medicine Production
-- **Scouting** — Speed + Utility + Agility — range/coverage (Speed), POI discovery (Utility), stealth (Agility; reduces chance of attracting raids/predators)
+- **Mining** — [[Strength|Base Stats]] — node damage
+- **Logging** — [[Strength|Base Stats]] — node damage (trees)
+- **Planting** — [[Utility|Base Stats]] — work speed
+- **Harvesting** — [[Agility|Base Stats]] — yield (delicate gathering, less crop damage)
+- **Hauling** — [[Speed|Base Stats]] + [[Vitality|Base Stats]] — transit speed ([[Speed|Base Stats]]) + carry capacity per trip (Vitality)
+- **Doctoring** — [[Agility|Base Stats]] — treatment quality + Medicine Production
+- **Scouting** — [[Speed|Base Stats]] + [[Utility|Base Stats]] + [[Agility|Base Stats]] — range/coverage ([[Speed|Base Stats]]), POI discovery ([[Utility|Base Stats]]), stealth ([[Agility|Base Stats]]; reduces chance of attracting raids/predators)
 
 ### Elemental Generation Jobs (Type-Restricted)
-- **Heat Generation** — Strength — Fire only — thermal output
-- **Water Generation** — Vitality — Water only — water output
-- **Electricity Generation** — Speed — Electric only — electrical output
-- **Cooling** — Defense — Ice only — thermal reduction
+- **Heat Generation** — [[Strength|Base Stats]] — Fire only — thermal output
+- **Water Generation** — [[Vitality|Base Stats]] — Water only — water output
+- **Electricity Generation** — [[Speed|Base Stats]] — Electric only — electrical output
+- **Cooling** — [[Defense|Base Stats]] — Ice only — thermal reduction
 
 ### Stage 2-Only Job
-- **Crafting** — Agility — Stage 2 evolutions only (Astraloom is the sole species exception; see [[The Bud Roster Index]])
+- **Crafting** — [[Agility|Base Stats]] — Stage 2 evolutions only (Astraloom is the sole species exception; see [[The Bud Roster Index]])
 
 ## Job Slots and Evolution
 - Every Stage 1 Bud has exactly two job specializations and three possible Stage 2 evolutions (Blooming):
@@ -44,9 +44,9 @@ There are 12 job specializations. 11 are available at Stage 1; **Crafting** is r
   - **Levels 5-10:** Pure efficiency scaling.
 
 ## Job Throughput Formula
-- **Output per Second = (Job Level x Primary Stat) x (1 + Utility Work Speed Bonus)**
+- **Output per Second = (Job Level x Primary Stat) x (1 + [[Utility|Base Stats]] Work Speed Bonus)**
 - Primary Stat determines quality/power/effectiveness.
-- Utility provides the universal speed multiplier.
+- [[Utility|Base Stats]] provides the universal work speed multiplier.
 - Job Level (1-10) scales base output.
 
 ### Cooperative Throughput (Player + Bud at a Workstation)
