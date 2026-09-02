@@ -14,7 +14,7 @@ Every entity in the game (Player and Buds) shares the same 6 base stats: Strengt
 - [[Job Specializations]] (The 12 Bud Jobs and Throughput Formula)
 - [[Leveling, Conditioning, and Stock]] (XP curves, stat variance, and training)
 
-## 2. Bloom Saturation and Sickness
+## 2. [[Bloom Saturation and Sickness]]
 The player is biologically susceptible to the Bloom. There is no natural immunity for the player; survival relies on crafted gear, food buffs, Symbiosis Harnesses, and faction serums. Buds are not susceptible to Bloom Saturation and do not suffer from any kind of debuff or sickness related to the Bloom, or temperature.
 
 - **Exposure Math:** `Delta = Saturation % - Bloom Resistance %`. If Delta is positive, debuffs ramp.
