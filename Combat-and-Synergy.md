@@ -14,13 +14,13 @@ Instead of a rigid Talent Tree, player roles are defined organically through a V
 - **Global Passives:** Proficiency passives are not conditional on the gear that earned them. Leveling shields grants "+10% Threat Generation" as a permanent character bonus that applies at all times (unless toggled off), not "while using a shield." Proficiency represents learned muscle memory, so growth persists across gear swaps and role changes.
 - **Thresholds:** Each weapon, armor, shield, and off-hand category has its own proficiency level. Hitting thresholds (e.g., every 5 levels) unlocks a passive tied to that category's identity.
 - **Weapon & Gear Identities:**
-  - *Swords:* Speed, tempo, multi-hit.
+  - *Swords:* Attack speed, tempo, multi-hit.
   - *Axes:* Raw damage, armor shred.
   - *Daggers:* Crit, precision.
   - *Maces/Hammers:* Stagger, poise, threat.
   - *Staves/Scepters:* Healing, bubble shields, support.
   - *Heavy Armor/Tower Shields:* Poise, mitigation, threat generation.
-  - *Light Armor/Bucklers:* Evasion, i-frame extension, Agility, debuff application.
+  - *Light Armor/Bucklers:* Evasion, i-frame extension, [[Agility|Base Stats]], debuff application.
 - **Toggles & Exclusion Tags (No Hard Cap):** Players own every passive they unlock, with no cap on ownership. Each passive can be toggled on/off freely. To preserve role identity and prevent contradictory stacking, passives carry exclusion tags (mirroring the Bud trait tag system): for example, [Aggro] passives conflict with [Stealth] passives, so only one can be active at a time. Conflicting passives are the primary limiter; a hard slot cap can be added later if playtesting reveals over-stacking.
 - **Loadouts:** Toggle configurations can be saved as named loadouts (e.g., "Tank," "Duelist," "Support") for one-click role swapping.
 - **The Duelist Hybrid:** Because passives are global and bucklers grant Agility-flavored bonuses, a sword + buckler build stacks tempo and debuff application, giving Support/hybrid players a fast, proactive way to apply Primers and Crowd Control.
@@ -44,8 +44,8 @@ Combat depth is achieved through hand-slot combinations and Right-Click contextu
 
 ## The Threat (Aggro) System
 Combat uses a hidden, MMO-style Threat meter. Enemies target the entity with the highest Threat in their range.
-- **Shields:** Provide Defense (Damage Reduction). The player's [[Vitality|Base Stats]] provides the Stagger Resistance needed to Shield Bash without flinching. Shields generate *zero* innate passive threat, but leveling Heavy Armor/Tower Shields increases the player's passive Threat generation.
-- **Shield Primers:** Shields can apply elemental Primer states via slotted Combat Imprints when executing a Shield Bash. Equipping a Buckler (which grants Agility bonuses) allows a "Debuff Tank" to scale their Crowd Control and DoT application effectively.
+- **Shields:** Provide [[Defense|Base Stats]] (Damage Reduction). The player's [[Vitality|Base Stats]] provides the Stagger Resistance needed to Shield Bash without flinching. Shields generate *zero* innate passive threat, but leveling Heavy Armor/Tower Shields increases the player's passive Threat generation.
+- **Shield Primers:** Shields can apply elemental Primer states via slotted Combat Imprints when executing a Shield Bash. Equipping a Buckler (which grants [[Agility|Base Stats]] bonuses) allows a "Debuff Tank" to scale their Crowd Control and DoT application effectively.
 - **The Armature:** Swinging the Armature generates a tiny amount of baseline Threat (slightly higher than a level 1-5 Bud's basic attack) so enemies don't completely ignore the player, but it cannot generate the high Threat required to tank.
 - **Active Skills:** Aggro dumping, threat transfer, and taunts are strictly Active Skill effects used by the player or Buds in real-time.
 
@@ -59,7 +59,7 @@ Combat uses a hidden, MMO-style Threat meter. Enemies target the entity with the
 
 ## Synergy: Primers, Detonators, and Timers
 Elemental synergy relies on tactical states rather than rigid mathematical recipes. The player and Buds can interchangeably act as Primers (applying a state) or Detonators (exploiting a state).
-- **Agility Scaling:** The application rate and effectiveness of Crowd Control (CC) and Damage Over Time (DoT) debuffs scale with the attacker's [[Agility]] stat.
+- **[[Agility|Base Stats]] Scaling:** The application rate and effectiveness of Crowd Control (CC) and Damage Over Time (DoT) debuffs scale with the attacker's Agility stat.
 - **Crowd Control (Stuns, Roots, Knockups):** Shortest timers (3 to 5 seconds). Requires immediate follow-up.
 - **Stat Shreds (Armor Break, Weakness, Shatter):** Medium timers (10 to 15 seconds). Gives automated Bud AI time to recognize and exploit the debuff.
 - **Damage Over Time (Burn, Poison, Bleed):** Longest timers (Up to 20 seconds).
