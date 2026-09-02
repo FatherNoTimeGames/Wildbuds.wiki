@@ -14,16 +14,11 @@ Every entity in the game (Player and Buds) shares the same 6 base stats: Strengt
 - [[Job Specializations]] (The 12 Bud Jobs and Throughput Formula)
 - [[Leveling, Conditioning, and Stock]] (XP curves, stat variance, and training)
 
-## 2. [[Bloom Saturation and Sickness]]
-The player is biologically susceptible to the Bloom. There is no natural immunity for the player; survival relies on crafted gear, food buffs, Symbiosis Harnesses, and faction serums. Buds are not susceptible to Bloom Saturation and do not suffer from any kind of debuff or sickness related to the Bloom, or temperature.
-
-- **Exposure Math:** `Delta = Saturation % - Bloom Resistance %`. If Delta is positive, debuffs ramp.
-- **Ramping Debuffs:** Early exposure applies proportional penalties to work speed, movement speed, and damage. Continued exposure escalates into Sickness (HP drain).
-- **Vignette Progression:** 
-  - *Stage 1:* Faint dusty purple smudge at screen edges, slightly muffled audio.
-  - *Stage 2:* Vignette thickens, pulses with heartbeat, edges lose color.
-  - *Stage 3:* Heavy tunnel vision, fast pulsing, microsecond screen stutters.
-- **Bloom Scarring:** Permanent cosmetic visual changes (bloodshot eyes, pale skin, mycelial veining) based on cumulative time spent in the HP Drain phase.
+## [[Bloom Saturation and Sickness]]
+The player is biologically susceptible to the Bloom, while Buds are entirely immune to both saturation and temperature extremes.
+- **Exposure Math:** `Delta = Saturation % - Bloom Resistance %`. A positive Delta ramps debuffs (work/movement/damage penalties) into Sickness (HP drain).
+- **Mitigation:** Relies on crafted gear, food buffs, Symbiosis Harnesses, faction serums, and powered indoor Air Filters.
+- **Scarring:** Cumulative time in the HP drain phase causes cosmetic scarring, which can be actively treated and reversed at the base Clinic.
 
 ## 3. The Bud System
 - **Evolution (Blooming):** Two-stage branching evolution. Stage 1 (base form, 2 jobs) evolves into Stage 2 (irreversible specialization based on accumulated job activity, gaining a 3rd job). A third branch exists for combat-specific evolutions.
