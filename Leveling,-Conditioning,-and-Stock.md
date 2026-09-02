@@ -32,6 +32,11 @@ This page covers how the player and Buds grow over time: general levels, job and
 - Stock maps to visual scale (Size) via a damped/clamped multiplier (0.90x-1.12x), so a max-Stock Bud is visibly larger without becoming absurd.
 - **Bloom-Touched (Shiny):** Rare (1/4000) max-Stock individuals with a species-specific reskin. A pure genetic lottery, not tied to biome or saturation.
 
+## Weapon & Gear Proficiency (Player Progression)
+- Instead of a rigid Talent Tree, player roles and combat passives are defined organically through a Valheim-style proficiency system. 
+- Using weapons, armor, and shields levels them up, granting global, toggleable passives at specific thresholds. 
+- See [[Combat and Synergy]] for the full breakdown of weapon identities, threshold passives, and the exclusion tag system.
+
 ## The Stat Calculation
 FinalStat = (SpeciesBase x Stock x (1 + Conditioning)) x square root of Level x (1 + sum of TraitBonus)
 
