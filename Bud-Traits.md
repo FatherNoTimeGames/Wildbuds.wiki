@@ -61,6 +61,7 @@ Traits are the passive genetic layer of a Bud. They are strictly positive stat m
 - **Armored:** Increases physical defense, reduces speed.
 - **Airborne:** Grants evasion buff, allows flight over obstacles.
 - **Burrower:** 15% Def buff; 10% Speed debuff. Moves by digging 1 z-level down.
+- **Aquatic (Design Pending):** Allows the Bud to swim and path through deep water bodies. Land Buds cannot cross deep water without bridges.
 
 ## Stat Calculation
 - Trait bonuses are applied last in the formula: FinalStat = (SpeciesBase x Stock x (1 + Conditioning)) x square root of Level x (1 + sum of TraitBonus). See [[Leveling, Conditioning, and Stock]].
