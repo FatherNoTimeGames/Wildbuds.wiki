@@ -36,7 +36,7 @@ Instead of mass-catching creatures to check their stats, players use a scanning 
 
 ## Capture Math and Synergy
 Base capture chance is determined by the **Crystal Tier** and the **Target's remaining HP** (lower HP = higher chance). This base chance is then modified by player stats and combat synergy:
-- **Utility Scaling:** The player's [[Base Stats|Utility]] stat provides a baseline "Capture Efficiency" multiplier, representing the player's attunement and focus.
+- **Utility Scaling:** The player's [[Utility|Base Stats]] stat provides a baseline "Capture Efficiency" multiplier, representing the player's attunement and focus.
 - **Crowd Control (CC) Multiplier:** Hard CC states (Root, Frozen, Stunned/Paralyzed) provide a massive multiplier to capture chance by physically incapacitating the target. 
   - *Stacking CC:* Ice applies "Chilled" stacks that build into "Frozen". Electric applies "Shocked" stacks that build into "Stunned". Grass applies "Root".
 - **Elemental Resonance (Weaknesses):** Applying a Bud's specific elemental weakness provides a large "Resonance Bonus" multiplier by disrupting its biology.
