@@ -37,6 +37,7 @@ Every entity in the game (the Player and Buds) shares the same 6 base stats, but
 
 ### 6. Utility (Efficiency & Flow)
 - **Combat:** Active Skill Cooldown Reduction (for both Player weapon skills and Bud active skills).
+- **Capture Efficiency:** Scales the player's baseline capture chance when using Capture Crystals.
 - **Player & Bud Actions:** Universal Work Speed multiplier (swinging tools, crafting queues, performing jobs).
 - **Bud Jobs:** Scouting POI discovery chance.
 
