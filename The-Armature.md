@@ -5,7 +5,7 @@ The Armature is the player's single, multi-purpose survival tool, replacing the 
 ## Overview and Form Factor
 - **Acquisition:** Found in the farmhouse during the opening sequence; already clamped to the player's wrist when full control begins.
 - **Form Factor:** Dormant, it resembles a heavy, geometric handled device. When activated it clamps over the wrist as a bracer and physically transforms between modes.
-- **UI & Projector:** The UI and building projector are emitted from a screen on the top side of the bracer.
+- **UI, Projector & Budpedia:** The UI and building projector are emitted from a screen on the top side of the bracer. This UI also integrates with the player's helmet/goggles to provide the passive **Budpedia Scanning** overlay, displaying wild Bud Stock and Traits at a glance once a species is registered.
 - **Equip Load:** The Armature has zero weight. It is treated as part of the player's body and does not count toward the player's Equip Load or Weight Class thresholds.
 
 ## Modes and Automatic Switching
