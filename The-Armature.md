@@ -38,7 +38,7 @@ The Armature does not accept standard Combat or Resource Imprints. Instead, it a
 - **Diplomatic Route:** Complete Researcher quests or objectives to receive the schematic.
 - **Murderous Route:** Kill the Researcher, loot the schematic, and apply it yourself. Progression is never locked.
 - Each tier grants: one additional Imprint slot (up to 4 total in the endgame), one increase to the maximum terraforming radius, and a base work-speed multiplier increase.
-- Base work tick rate scales with [[Utility]]. Node damage scales with [[Strength]].
+- Base work tick rate scales with [[Utility|Base Stats]]. Node damage scales with [[Strength|Base Stats]].
 
 ## Discovery Encyclopedia
 - The Armature acts as the encyclopedia and database for the discovery-based crafting progression, displaying and driving recipe discovery as the player picks up new materials. See [[Base Management and Operations]].
