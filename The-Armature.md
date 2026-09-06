@@ -13,7 +13,7 @@ The Armature automatically switches modes based on the crosshair target. There i
 - **Axe Mode:** Triggered automatically when aiming at trees. Trees are composed of voxel block nodes (trunk and canopy) rather than single physics entities. 
   - **Base Chop:** Chopping the base trunk node, or the terrain node directly beneath the tree, causes the *entire* tree to instantly convert into loose materials (logs, leaves, saplings) that fall to the ground as physics objects.
   - **Mid-Trunk Chop:** Chopping a block higher up the trunk causes only the nodes above it to detach, convert to materials, and fall.
-  - **Base Radius Rule:** Inside the player's Base Radius, felled materials drop statically (no physics scatter) to prevent base clutter and accidental structural damage. See [[Building and Structures]].
+  - **Loot Magnet:** Felled tree materials are automatically caught by the player's or Hauling Buds' loot magnet, preventing base clutter regardless of where the tree is chopped.
 - **Pick Mode:** Triggered automatically when aiming at terrain, dirt, or resource nodes. Default action mines a single block. Holding the secondary input expands to an area-of-effect radius brush. A contextual secondary action on soil or crops waters them.
 - **Hammer Mode:** Specific to crafting at a workbench. The Armature transforms visually during crafting animations.
 - **Projector Mode:** Specific to building. Building placement is instant. The Armature emits a short-range beam of light toward the cursor, projecting a holographic ghost of the building piece. In build mode (flying camera), the beam range stays fixed and placement remains tethered to the player's position.
