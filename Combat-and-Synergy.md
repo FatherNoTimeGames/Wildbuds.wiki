@@ -32,7 +32,7 @@ Combat depth is achieved through hand-slot combinations and Right-Click contextu
 - **Shield (Main) + 1H Weapon (Offhand):** Shield provides defensive stats. Offhand takes over L-Click attacks and dictates the R-Click Weapon Skill.
 - **Dual Wield (1H + 1H):** Main-hand dictates basic/heavy attacks. Off-hand dictates the Weapon Skill.
 - **2-Handed Weapon:** R-Click triggers the Weapon Skill.
-- **Ranged Weapons:** R-Click Aims. L-Click fires. Hold L-Click for Heavy/Charged Shot. No weapon skills.
+- **Ranged Weapons:** R-Click triggers a Zoom (with optional time slowdown to match melee tactical tempo). L-Click fires. Hold L-Click for Heavy/Charged Shot. Weapons with scopes use a tighter, stronger zoom. No weapon skills.
 
 ## Weapons, Tools, and The Armature
 - **Melee:** Swords, Axes, Spears, Maces/hammers, Daggers, Scythes.
