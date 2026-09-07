@@ -30,7 +30,7 @@ Combat depth is achieved through hand-slot combinations and Right-Click contextu
 - **1H Weapon + Empty/Stat-Stick Offhand:** R-Click triggers the Weapon Skill.
 - **1H Weapon + Shield:** R-Click holds to Block. L-Click while blocking executes a Shield Bash (generates high threat/stagger and triggers shield-slotted Imprints). Weapon skill disabled.
 - **Shield (Main) + 1H Weapon (Offhand):** Shield provides defensive stats. Offhand takes over L-Click attacks and dictates the R-Click Weapon Skill.
-- **Dual Wield (1H + 1H):** Main-hand dictates basic/heavy attacks. Off-hand dictates the Weapon Skill.
+- **Dual Wield (1H + 1H):** Main-hand dictates basic/heavy attacks and deals the regular attack damage; off-hand dictates the Weapon Skill. The animation may show both weapons striking at once, but only the main-hand's damage applies. (TBD)
 - **2-Handed Weapon:** R-Click triggers the Weapon Skill.
 - **Ranged Weapons:** R-Click triggers a Zoom (with optional time slowdown to match melee tactical tempo). L-Click fires. Hold L-Click for Heavy/Charged Shot. Weapons with scopes use a tighter, stronger zoom. No weapon skills.
 
