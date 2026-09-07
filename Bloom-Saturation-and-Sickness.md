@@ -16,7 +16,8 @@ Bloom saturation is the game's tiered, radiation-like environmental hazard. The 
 - **Tuning Example:** 60% Saturation vs 50% Resistance creates a slow ramp (roughly 10 minutes before Sickness). 70% Saturation vs 50% Resistance ramps faster.
 
 ## Resistance Sources
-- **Crafted Gear (Primary):** The main mitigation method is crafting resistance properties directly onto gear. Dedicated single-item resistance gear also exists.
+- **Crafted Gear (Primary):** Bloom-touched armor variants carry innate Bloom resistance (slightly weaker base stats in exchange); dedicated single-purpose resistance gear also exists. See [[Gear, Weapons, and Grafts]].
+- **Resistance Grafts:** [Armor]- or [All]-tagged Grafts stack on top of variant resistance.
 - **Food Buffs:** Temporary resistance from prepared meals.
 - **Symbiosis Harness:** Strapping a Doctoring Bud (e.g., Duskrags) to the player's back provides a passive Bloom-Resistance aura.
 - **Faction Serums:** The Chosen of the Bloom's Serum Project synthesizes temporary resistance from the God Figure's blood.
