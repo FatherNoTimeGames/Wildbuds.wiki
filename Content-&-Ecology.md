@@ -9,7 +9,7 @@ This pillar covers the creatures, gear, materials, and the living ecology of Wil
 - [[Breeding and Genetics]] - Pod Types, the Bloom-Pod, the Incubator, and inheritance rules.
 
 ## Gear, Weapons, and Imprints
-- [[Gear, Weapons, and Imprints]] - The Hand System, melee and ranged weapon identities, armor weight classes, and the three Imprint categories (Combat, Resource, Armature).
+- [[Gear, Weapons, and Grafts]] - The Hand System, melee and ranged weapon identities, armor weight classes, and the three Imprint categories (Combat, Resource, Armature).
 
 ## Materials and the Economy
 - [[Materials and the Crafting Economy]] - Clean vs. Mutated resources, the discovery-based crafting loop, and breeding byproducts.
