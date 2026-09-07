@@ -5,7 +5,7 @@ This pillar covers the creatures, gear, materials, and the living ecology of Wil
 ## The Creatures and Genetics
 - [[The Bud Roster and Ecology]] - The 25 Stage 1 species, the 7 elemental types, anatomy rules, and the simulated wild food web.
 - [[Evolution (Blooming)]] - Stage 2 branching paths, combat variants, and the spatial failsafe for massive creatures.
-- [[Bud Traits and Genetics]] - The passive genetic layer, tags, exclusion lists, and the Trait Workbench.
+- [[Bud Traits]] - The passive genetic layer, tags, exclusion lists, and the Trait Workbench.
 - [[Breeding and Genetics]] - Pod Types, the Bloom-Pod, the Incubator, and inheritance rules.
 
 ## Gear, Weapons, and Imprints
