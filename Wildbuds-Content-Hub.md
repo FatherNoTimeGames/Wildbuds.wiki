@@ -38,7 +38,7 @@ Welcome to the master design document for **Wildbuds**. This wiki serves as the 
 *The creatures, items, and materials that populate the world.*
 - The Stage 1 Bud Roster (25 Total) and Design Rules.
 - Traits, Genetics, and the Exclusion Tag System.
-- Gear, Imprints, Weapons, and Harnesses.
+- Gear, Grafts, Weapons, and Harnesses.
 
 ### 4. [[Narrative & Factions]]
 *The lore, story beats, and geopolitical landscape.*
