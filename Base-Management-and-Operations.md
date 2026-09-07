@@ -20,7 +20,7 @@ Gathering is handled via designated zones rather than material-gathering worksta
 - **Workstations:** Processing (Smelters, Anvils, Looms, Incubators) requires physical workstations. There are no shared assembly lines; workstations are one-worker-at-a-time with Necesse-style crafting queues.
 - **Cooperative Throughput:** If the player works at a station alongside a Bud, the formula is: `Job Level x (Bud Stat + Player Stat) x (1 + Bud Util) x (1 + Player Util)`.
 - **Discovery Mechanic:** There is no tech tree for recipes. Progression is discovery-based. As the player picks up new materials, they learn how to craft items using them. The Armature acts as the encyclopedia and database. See [[The Armature]].
-- **Makeshift Gathering:** If a player uses a Combat Weapon to strike a resource node, it functions as a makeshift tool. It yields a fraction of the resources and deals heavily reduced damage, but it does *not* trigger slotted Imprints. The Armature remains the dedicated tool for gathering.
+- **Makeshift Gathering:** If a player uses a Combat Weapon to strike a resource node, it functions as a makeshift tool. It yields a fraction of the resources and deals heavily reduced damage, but it does *not* trigger slotted Combat Grafts. The Armature remains the dedicated tool for gathering.
 
 ## Storage and Inventory
 - **Granular Storage:** Storage uses a Necesse-style filtering system. Each item has a type. The player can restrict or allow entire types, or expand the filter list to restrict/allow individual items within that type.
