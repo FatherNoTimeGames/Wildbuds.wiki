@@ -1,6 +1,6 @@
 # Content & Ecology
 
-This pillar covers the creatures, gear, materials, and the living ecology of Wildbuds. It defines the 25 baseline species, the elemental typing and anatomy rules, the player's gear and Imprint systems, and the resource economy.
+This pillar covers the creatures, gear, materials, and the living ecology of Wildbuds. It defines the 25 baseline species, the elemental typing and anatomy rules, the player's gear and Graft systems, and the resource economy.
 
 ## The Creatures and Genetics
 - [[The Bud Roster and Ecology]] - The 25 Stage 1 species, the 7 elemental types, anatomy rules, and the simulated wild food web.
