@@ -8,7 +8,7 @@ This pillar covers the creatures, gear, materials, and the living ecology of Wil
 - [[Bud Traits]] - The passive genetic layer, tags, exclusion lists, and the Trait Workbench.
 - [[Breeding and Genetics]] - Pod Types, the Bloom-Pod, the Incubator, and inheritance rules.
 
-## Gear, Weapons, and Imprints
+## Gear, Weapons, and Grafts
 - [[Gear, Weapons, and Grafts]] - The Hand System, melee and ranged weapon identities, armor weight classes, and the three Imprint categories (Combat, Resource, Armature).
 
 ## Materials and the Economy
