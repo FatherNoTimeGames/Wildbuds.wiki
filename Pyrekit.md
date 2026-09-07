@@ -1,31 +1,31 @@
-# Blastwick (Bombardier Beetle)
+# Pyrekit (Black Kite)
 
 ## Overview
-Small, dark, glossy-armored, with a visibly segmented aim-capable abdomen tip that vents faint steam.
+Angular, broad-winged raptor with a forked tail, dark soot-stained feathers, and a sharp hooked beak.
 
 ## Anatomy and Biology
-Mixes volatile chemicals internally to eject a boiling, popping spray. The explosive concussive force of its chemical reactions maps perfectly to breaking hard rock, while its glossy carapace provides immense natural protection.
+A firehawk that drops smoldering twigs to start fires and flush out prey. Its massive aerial range and thermal manipulation make it an unparalleled scout and a living heat-generator for base furnaces.
 
 ## Typing and Jobs
 - **Type:** Fire
-- **Jobs:** Heat Generation ([[Strength|Base Stats]]), Mining ([[Strength|Base Stats]])
+- **Jobs:** Heat Generation ([[Strength|Base Stats]]), Scouting ([[Speed|Base Stats]] + [[Utility|Base Stats]] + [[Agility|Base Stats]])
 
 ## Size and Pathing
 - **Collision Footprint:** 1 tile
 - **Size Stat (Recommended Clearance):** 3
 
 ## Breeding
-- **Pod Type:** Chitin
+- **Pod Type:** Winged
 
 ## Traits
-- **Species-Exclusive Trait:** Armored (Increases physical defense, reduces speed)
+- **Species-Exclusive Trait:** Airborne (Grants evasion buff, allows flight over obstacles)
 
 ## Blooming Branches
 
 ### Heat Generation Bloom
 TBD
 
-### Mining Bloom
+### Scouting Bloom
 TBD
 
 ### Combat Bloom
