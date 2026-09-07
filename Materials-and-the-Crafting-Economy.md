@@ -8,7 +8,7 @@ Every progression path in Wildbuds flows through a deliberately consolidated mat
 - **Metals:** The Metal category contains typed metals (Copper, Iron, and later zone metals). Ores smelt into ingots; ingots are the crafting currency of metalwork.
 - **Zone-tiered variants:** Fringe zones mix standard resources with early mutated variants (e.g., Glowing Copper). Heavy/Core zones hold concentrated rares (e.g., Mycelial Iron, Core Shards), guarded by high-level Buds and requiring resistance gear to mine safely.
 - **Bloom-touched materials:** Rare ingredients found in saturated zones (foraging, rare nodes, ecological drops). They are used exclusively as variant-schematic ingredients, never as structural base components.
-- **Bloom Resin:** The universal sink material, harvested from crystallized Bloom-matter nodes using the [[The Armature|Armature]]. Crafts all four Capture Crystal tiers and fuels the Trait Workbench. See [[Capture System]] and [[Bud Traits]].
+- **Bloom Resin:** The universal sink material, harvested from crystallized Bloom-matter nodes using the [[The Armature]]. Crafts all four Capture Crystal tiers and fuels the Trait Workbench. See [[Capture System]] and [[Bud Traits]].
 
 ## The Discovery Mechanic
 - **Pickup discovery:** Picking up any new material for the first time registers it in the Armature database and teaches the baseline recipes that use it. The Armature is the encyclopedia for all discovered crafting knowledge. See [[The Armature]].
