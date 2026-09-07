@@ -28,7 +28,7 @@ Instead of a rigid Talent Tree, player roles are defined organically through a V
 ## The Hand System and Weapon Skills
 Combat depth is achieved through hand-slot combinations and Right-Click contextual actions. Left-Click is always Basic Attack / Heavy Attack (Hold).
 - **1H Weapon + Empty/Stat-Stick Offhand:** R-Click triggers the Weapon Skill.
-- **1H Weapon + Shield:** R-Click holds to Block. L-Click while blocking executes a Shield Bash (generates high threat/stagger and triggers shield-slotted Imprints). Weapon skill disabled.
+- **1H Weapon + Shield:** R-Click holds to Block. L-Click while blocking executes a Shield Bash (generates high threat/stagger and triggers shield-slotted Grafts). Weapon skill disabled.
 - **Shield (Main) + 1H Weapon (Offhand):** Shield provides defensive stats. Offhand takes over L-Click attacks and dictates the R-Click Weapon Skill.
 - **Dual Wield (1H + 1H):** Main-hand dictates basic/heavy attacks and deals the regular attack damage; off-hand dictates the Weapon Skill. The animation may show both weapons striking at once, but only the main-hand's damage applies. (TBD)
 - **2-Handed Weapon:** R-Click triggers the Weapon Skill.
@@ -45,7 +45,7 @@ Combat depth is achieved through hand-slot combinations and Right-Click contextu
 ## The Threat (Aggro) System
 Combat uses a hidden, MMO-style Threat meter. Enemies target the entity with the highest Threat in their range.
 - **Shields:** Provide [[Defense|Base Stats]] (Damage Reduction). The player's [[Vitality|Base Stats]] provides the Stagger Resistance needed to Shield Bash without flinching. Shields generate *zero* innate passive threat, but leveling Heavy Armor/Tower Shields increases the player's passive Threat generation.
-- **Shield Primers:** Shields can apply elemental Primer states via slotted Combat Imprints when executing a Shield Bash. Equipping a Buckler (which grants [[Agility|Base Stats]] bonuses) allows a "Debuff Tank" to scale their Crowd Control and DoT application effectively.
+- **Shield Primers:** Shields can apply elemental Primer states via slotted Combat Grafts when executing a Shield Bash. Equipping a Buckler (which grants [[Agility|Base Stats]] bonuses) allows a "Debuff Tank" to scale their Crowd Control and DoT application effectively.
 - **The Armature:** Swinging the Armature generates a tiny amount of baseline Threat (slightly higher than a level 1-5 Bud's basic attack) so enemies don't completely ignore the player, but it cannot generate the high Threat required to tank.
 - **Active Skills:** Aggro dumping, threat transfer, and taunts are strictly Active Skill effects used by the player or Buds in real-time.
 
