@@ -44,7 +44,7 @@ The Bloom spreads via a weighted flood-fill algorithm radiating from the Impact 
 NPCs and settlements are static; their locations, inventories, and dialogue are baked during world generation based on saturation.
 - **Towns (Safe Havens):** Generated exclusively in Clean zones, often nestled behind mountain barriers. 
 - **Outposts (The Frontier):** Generated in early Fringe zones. Small, fortified scavenger camps.
-- **Ruined Cities (Dungeons):** Generated in Fringe or Heavy zones. Abandoned human settlements overtaken by the Bloom Overlay.
+- **Ruined Cities (Dungeons):** Generated in Fringe or Heavy zones. Abandoned human settlements overtaken by the Bloom. High-risk dungeons containing rare Grafts and stage 2 Buds.
 - **Research Stations:** Neutral Researcher facilities holding Armature upgrade schematics.
 
 ## Spawning: Buds and Resources
