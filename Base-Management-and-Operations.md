@@ -15,9 +15,10 @@ Gathering is handled via designated zones rather than material-gathering worksta
   - *Manual Loop:* The player places soil, plants seeds, waters them via the Armature, and harvests by hand.
   - *Automated Loop:* The player designates a Farming Zone. The required soil is laid automatically. Assigned Planting, Water Generation, and Harvesting Buds then execute the loop. Hauling Buds move the yield to storage.
 - **Orchard Zones:** The player designates an area for a specific tree seed. Planting Buds plant the seeds (no Watering Bud required). Once the trees reach full size, Logging Buds automatically chop the base node to trigger the full-tree break and haul the wood.
+- **The Ranch:** Any Bud can be assigned to a Ranch to passively produce the items on its registered drop table over time. Assigning a Bud to a Ranch occupies it; it cannot perform other base jobs while ranching. There is no dedicated ranching job; assignment is per-Bud. See [[Materials and the Crafting Economy]].
 
 ## Crafting, Workstations, and Discovery
-- **Workstations:** Processing (Smelters, Anvils, Looms, Incubators) requires physical workstations. There are no shared assembly lines; workstations are one-worker-at-a-time with Necesse-style crafting queues.
+- **Workstations:** Processing (Smelters, Forges, Looms, Incubators) requires physical workstations. The Smelter produces ingots from ore; the Forge crafts amalgams and metal gear. There are no shared assembly lines; workstations are one-worker-at-a-time with Necesse-style crafting queues.
 - **Cooperative Throughput:** If the player works at a station alongside a Bud, the formula is: `Job Level x (Bud Stat + Player Stat) x (1 + Bud Util) x (1 + Player Util)`.
 - **Discovery Mechanic:** There is no tech tree for recipes. Progression is discovery-based. As the player picks up new materials, they learn how to craft items using them. The Armature acts as the encyclopedia and database. See [[The Armature]].
 - **Makeshift Gathering:** If a player uses a Combat Weapon to strike a resource node, it functions as a makeshift tool. It yields a fraction of the resources and deals heavily reduced damage, but it does *not* trigger slotted Combat Grafts. The Armature remains the dedicated tool for gathering.
