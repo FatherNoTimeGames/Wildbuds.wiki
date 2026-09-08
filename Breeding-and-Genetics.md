@@ -31,9 +31,3 @@ Breeding is the nurture-side counterpart to capture and the primary route for se
 - **Traits and Active Skills:** Traits and inheritable active skills are passed down from the parents, with any remaining slots filled from the species' random pool. All rolls respect the tag and exclusion list, and a Bud can never hold two copies of the same trait. Cross-breeding is the primary way to introduce foreign traits/skills into a species line.
 - **Species-Exclusive Traits:** These are non-breedable and are never inherited via the standard pool (though they may be passed down if a Stage 2 bridge is used, depending on specific skill-inheritance rules).
 - **What Is Not Inherited:** General level, job levels, the combat track, and Conditioning are all earned, never inherited. See [[Leveling, Conditioning, and Stock]].
-
-## Breeding Byproduct (Possible Mechanics)
-- **Concept:** When a Bloom-Pod hatches in the Incubator, it leaves behind a secondary material (e.g., Husk Resin, Symbiotic Nectar, or Mycelial Cord).
-- **Constraints:** The material must be useful but not strictly required for core progression. It should not gate unrelated systems (like base building or weapons).
-- **Usage:** Potential uses include crafting high-tier Symbiosis Harnesses, boosting Conditioning efficiency, or resetting traits.
-- **Availability:** Breeding should not be the only way to obtain this material. It should also be found via foraging, mining rare nodes, or faction trading.
