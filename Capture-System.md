@@ -19,7 +19,9 @@ Crystals are crafted from Bloom Resin and zone-specific mutated materials. Highe
 Instead of mass-catching creatures to check their stats, players use a scanning mechanic to cherry-pick the best Buds in the wild.
 - **The First Scan:** When encountering an unseen species, the player aims at the Bud (as if to throw a crystal) and presses an alternate input to **Scan** instead of catch. This registers the species to the Budpedia.
 - **Passive HUD Scanning:** Once a species is registered, the player's helmet/goggles (or Armature UI) passively displays the wild Bud's **Stock values** and **Traits** at a glance when looking at them. 
-- **The Budpedia:** Accessible via the Armature menu, the Budpedia is a comprehensive database. It includes lore, passive abilities, Pod Types (for breeding compatibility), elemental types, and drop tables. 
+- **The Budpedia:** Accessible via the Armature menu, the Budpedia is a comprehensive database. It includes lore, passive abilities, Pod Types (for breeding compatibility), elemental types, and drop tables.
+- **Drop Table Registration:** Scanning a species registers its full drop table in the Budpedia details UI and immediately discovers all crafting schematics dependent on those drops — no kill or capture required. (Passive scanner overlay display of drop tables is TBD pending UI window sizing.)
+- **No Capture Materials:** Capturing a Bud grants no materials; materials come from kills and Ranch production only. See [[Materials and the Crafting Economy]]. 
 - **Researcher Incentives:** The neutral Researcher faction actively requests help with field research, offering high-tier rewards and schematics for reaching completion thresholds in the Budpedia. This incentivizes exploration and scanning over mass-catching.
 
 ## The Armature Capture Sequence
