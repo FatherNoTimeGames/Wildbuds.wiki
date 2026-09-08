@@ -15,7 +15,7 @@ Player equipment in Wildbuds is discovery-crafted and physically socketed. Gear 
 
 ## Base Stats, Amalgams, and Bloom-Touched Variants
 - **Base Versions:** Crafted from amalgams (alloyed base materials). Higher-tier amalgams are sourced from Bloom-saturated zones but are thematically clean. Base gear carries flat stats only: weapons = attack / attack speed / weight; shields = defense / weight; armor = defense / weight.
-- **Bloom-Touched Variants:** Bloom-touched materials are applied as crafting modifiers at the bench, producing variants with slightly weaker base stats in exchange for an elemental bonus or effect (weapons), or an elemental bonus/effect **or innate Bloom resistance** (armor and shields).
+- **Bloom-Touched Variants:** Variants are standalone crafting schematics (like standard arrows vs. fire arrows), unlocked when any one of their required materials is found. Each variant type requires its specific Bloom-touched material as an ingredient, and a gear piece may carry one variant modifier or several per schematic design. Variants trade slightly weaker base stats for an elemental bonus or effect (weapons), or an elemental bonus/effect **or innate Bloom resistance** (armor and shields). See [[Materials and the Crafting Economy]].
 - **The Resistance Stack:** Bloom resistance comes from Bloom-touched armor variants, resistance Grafts, Chosen serums (the Serum Project), food buffs, and Symbiosis Harnesses. See [[Bloom Saturation and Sickness]].
 
 ## Acquisition: Crafted First, Bought Optionally
